@@ -79,17 +79,6 @@ A data analysis project exploring the **ClassicModels sales database** with SQL,
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=khayat553&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Khayat's GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khayat553&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
